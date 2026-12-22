@@ -1,0 +1,53 @@
+
+{
+  "topics": [
+    {
+      "id": 1,
+      "title": "Workplace Sexual Harassment",
+      "category": "Workplace Rights",
+      "law": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+      "description": "This law provides a framework to prevent and address sexual harassment of women at workplaces. It provides for Internal Committees and Local Committees to receive and address complaints.",
+      "source": "https://www.indiacode.nic.in/"
+    },
+    {
+      "id": 2,
+      "title": "Domestic Violence",
+      "category": "Personal Safety",
+      "law": "Protection of Women from Domestic Violence Act, 2005",
+      "description": "This law provides civil protections and remedies for women facing domestic violence, including protection, residence and monetary reliefs, subject to the law.",
+      "source": "https://www.indiacode.nic.in/"
+    },
+    {
+      "id": 3,
+      "title": "Marriage Rights",
+      "category": "Marriage and Family",
+      "law": "Applicable personal and family laws in India",
+      "description": "Marriage rights and legal requirements in India can depend on the applicable personal law or the Special Marriage Act. The legal position may vary depending on the circumstances.",
+      "source": "https://www.indiacode.nic.in/"
+    },
+    {
+      "id": 4,
+      "title": "Property and Inheritance Rights",
+      "category": "Property Rights",
+      "law": "Applicable succession and personal laws in India",
+      "description": "Women's inheritance and property rights depend on the applicable succession law, personal law, ownership documents and family circumstances.",
+      "source": "https://www.indiacode.nic.in/"
+    },
+    {
+      "id": 5,
+      "title": "Dowry Harassment",
+      "category": "Marriage and Family",
+      "law": "Dowry Prohibition Act, 1961",
+      "description": "The law prohibits giving, taking and demanding dowry. Other criminal laws may also apply to cruelty or harassment connected with dowry.",
+      "source": "https://www.indiacode.nic.in/"
+    },
+    {
+      "id": 6,
+      "title": "Free Legal Aid",
+      "category": "Legal Assistance",
+      "law": "Legal Services Authorities Act, 1987",
+      "description": "Women are eligible for free legal services under Section 12(c), subject to the applicable legal services authority process.",
+      "source": "https://nalsa.gov.in/"
+    }
+  ]
+}

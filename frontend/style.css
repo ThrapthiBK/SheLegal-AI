@@ -1,0 +1,279 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation */
+
+.navbar {
+    background-color: #8e3568;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar h1 {
+    font-size: 26px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #ffd9ed;
+}
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #f9d7e9, #fff0f7);
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #8e3568;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin: 12px auto;
+    max-width: 650px;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 25px;
+    background-color: #8e3568;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.hero-button:hover {
+    background-color: #702750;
+}
+
+#backend-status {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Legal Rights Section */
+
+.rights {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.rights h2,
+.ask-section h2,
+.support h2 {
+    color: #8e3568;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+    color: #8e3568;
+    margin-bottom: 10px;
+}
+
+.card span {
+    display: inline-block;
+    margin-top: 12px;
+    color: #8e3568;
+    font-weight: bold;
+}
+
+/* Ask AI Section */
+
+.ask-section {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #fff0f7;
+}
+
+.ask-section textarea {
+    display: block;
+    width: 90%;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+.ask-section button {
+    padding: 12px 30px;
+    background-color: #8e3568;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.ask-section button:hover {
+    background-color: #702750;
+}
+
+/* Answer Display */
+
+.response-container {
+    width: 90%;
+    max-width: 750px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.answer-card {
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.answer-card > h3 {
+    margin-bottom: 12px;
+    color: #8e3568;
+}
+
+.answer-card > p {
+    margin: 10px 0;
+}
+
+.legal-topic {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #fff8fc;
+    border-left: 4px solid #a84b80;
+    border-radius: 8px;
+}
+
+.legal-topic h3 {
+    margin-bottom: 15px;
+    color: #8e3568;
+}
+
+.legal-topic p {
+    margin: 8px 0;
+}
+
+.legal-topic a {
+    color: #8e3568;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.legal-topic a:hover {
+    text-decoration: underline;
+}
+
+.disclaimer {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #fff3e0;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #76551c;
+}
+
+/* Support Section */
+
+.support {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.support p {
+    max-width: 700px;
+    margin: 10px auto;
+}
+
+/* Footer */
+
+footer {
+    background-color: #8e3568;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+}

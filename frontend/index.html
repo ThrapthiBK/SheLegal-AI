@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SheLegal AI - Women's Legal Assistance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1>SheLegal AI</h1>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rights">Legal Rights</a></li>
+                <li><a href="#ask">Ask AI</a></li>
+                <li><a href="#support">Find Support</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>Know Your Rights. Empower Yourself.</h2>
+        <p>
+            SheLegal AI helps women understand their legal rights
+            through simple and accessible information.
+        </p>
+        <a href="#ask" class="hero-button">Ask a Legal Question</a>
+        <p id="backend-status">Checking backend connection...</p>
+    </section>
+
+    <section class="rights" id="rights">
+        <h2>Explore Your Legal Rights</h2>
+
+        <div class="card-container">
+
+            <div class="card"
+                 onclick="selectTopic('What are women\'s workplace rights?')">
+                <h3>Workplace Rights</h3>
+                <p>Understand workplace safety, equality and harassment laws.</p>
+                <span>Explore More →</span>
+            </div>
+
+            <div class="card"
+                 onclick="selectTopic('What protection is available against domestic violence?')">
+                <h3>Domestic Violence</h3>
+                <p>Learn about legal protections against domestic violence.</p>
+                <span>Explore More →</span>
+            </div>
+
+            <div class="card"
+                 onclick="selectTopic('What are women\'s legal rights related to marriage?')">
+                <h3>Marriage Rights</h3>
+                <p>Understand important laws related to marriage and family.</p>
+                <span>Explore More →</span>
+            </div>
+
+            <div class="card"
+                 onclick="selectTopic('What are women\'s property and inheritance rights?')">
+                <h3>Property Rights</h3>
+                <p>Learn about women's rights to property and inheritance.</p>
+                <span>Explore More →</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="ask-section" id="ask">
+        <h2>Ask SheLegal AI</h2>
+
+        <p>
+            Have a question about your legal rights?
+            Enter your question below.
+        </p>
+
+        <textarea
+            id="question"
+            placeholder="Example: What protection is available against domestic violence?"
+            rows="4">
+        </textarea>
+
+        <button onclick="askQuestion()">Ask Question</button>
+
+        <div id="response" class="response-container"></div>
+    </section>
+
+    <section class="support" id="support">
+        <h2>Find Support</h2>
+        <p>
+            If you are facing an urgent threat, contact local emergency
+            services or a trusted support organisation.
+        </p>
+        <p>
+            SheLegal AI provides general legal information and does not
+            replace advice from a qualified lawyer.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 SheLegal AI. All Rights Reserved.</p>
+        <p>Know Your Rights. Empower Yourself.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
